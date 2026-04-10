@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VELOCE — Luxury Car Showroom</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursor-trail"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">VELOCE</div>
+      <div class="loader-bar"><div class="loader-fill" id="loader-fill"></div></div>
+      <div class="loader-pct" id="loader-pct">0%</div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">VELOCE</a>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="#collection">Collection</a></li>
+      <li><a href="#showroom">Showroom</a></li>
+      <li><a href="#heritage">Heritage</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <span class="nav-line"></span>
+      <a href="tel:+201001234567" class="nav-tel">
+        <i class="fa-solid fa-phone-volume"></i> +20 100 123 4567
+      </a>
+      <button class="nav-burger" id="nav-burger">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1800&q=85" alt="" class="hero-bg-img" id="hero-bg-img"/>
+      <div class="hero-bg-overlay"></div>
+      <div class="hero-grain"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="dot-pulse"></span>
+        <span>Cairo's Premier Luxury Showroom</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line l1">THE ART OF</span>
+        <span class="line l2"><em>DRIVING</em></span>
+        <span class="line l3">REDEFINED</span>
+      </h1>
+
+      <p class="hero-body">
+        We don't just sell cars. We match extraordinary machines<br/>
+        with the people who truly deserve them.
+      </p>
+
+      <div class="hero-cta-wrap">
+        <a href="#collection" class="cta-gold">
+          <span>Explore Collection</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="cta-ghost">
+          <i class="fa-regular fa-calendar"></i>
+          <span>Book a Viewing</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-sidebar">
+      <div class="hs-item">
+        <span class="hs-num">320<sup>+</sup></span>
+        <span class="hs-label">Curated Vehicles</span>
+      </div>
+      <div class="hs-sep"></div>
+      <div class="hs-item">
+        <span class="hs-num">12</span>
+        <span class="hs-label">Years of Excellence</span>
+      </div>
+      <div class="hs-sep"></div>
+      <div class="hs-item">
+        <span class="hs-num">98<sup>%</sup></span>
+        <span class="hs-label">Client Satisfaction</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+
+    <!-- FEATURED MINI -->
+    <div class="hero-featured-car">
+      <div class="hfc-label">FEATURED TODAY</div>
+      <div class="hfc-name">Lamborghini Urus</div>
+      <div class="hfc-price">EGP 18,500,000</div>
+      <a href="#collection" class="hfc-link">
+        View Details <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>FERRARI</span><span class="bull">◆</span>
+      <span>LAMBORGHINI</span><span class="bull">◆</span>
+      <span>ROLLS-ROYCE</span><span class="bull">◆</span>
+      <span>BENTLEY</span><span class="bull">◆</span>
+      <span>PORSCHE</span><span class="bull">◆</span>
+      <span>ASTON MARTIN</span><span class="bull">◆</span>
+      <span>McLAREN</span><span class="bull">◆</span>
+      <span>MASERATI</span><span class="bull">◆</span>
+      <span>FERRARI</span><span class="bull">◆</span>
+      <span>LAMBORGHINI</span><span class="bull">◆</span>
+      <span>ROLLS-ROYCE</span><span class="bull">◆</span>
+      <span>BENTLEY</span><span class="bull">◆</span>
+      <span>PORSCHE</span><span class="bull">◆</span>
+      <span>ASTON MARTIN</span><span class="bull">◆</span>
+      <span>McLAREN</span><span class="bull">◆</span>
+      <span>MASERATI</span><span class="bull">◆</span>
+    </div>
+  </div>
+
+  <!-- COLLECTION -->
+  <section class="collection" id="collection">
+    <div class="col-header">
+      <div class="col-header-left">
+        <p class="eyebrow">— Our Collection</p>
+        <h2 class="section-heading">Exceptional <em>Machines</em></h2>
+      </div>
+      <div class="col-header-right">
+        <p>Every car in our showroom is hand-selected, fully inspected, and documented with absolute transparency.</p>
+        <div class="col-filters" id="col-filters">
+          <button class="cf active" data-f="all">All</button>
+          <button class="cf" data-f="Supercar">Supercar</button>
+          <button class="cf" data-f="Luxury Sedan">Luxury Sedan</button>
+          <button class="cf" data-f="Luxury SUV">Luxury SUV</button>
+          <button class="cf" data-f="Sports">Sports</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cars-grid" id="cars-grid">
+      <!-- injected by JS -->
+    </div>
+
+    <div class="col-footer">
+      <button class="btn-more" id="load-more">
+        <span>Load More</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+    </div>
+  </section>
+
+  <!-- EDITORIAL BREAK -->
+  <section class="editorial">
+    <div class="ed-left">
+      <div class="ed-img-wrap">
+        <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=900&q=80" alt="Luxury Car" class="ed-img"/>
+        <div class="ed-img-caption">
+          <span>Ferrari Roma — 2023</span>
+        </div>
+      </div>
+    </div>
+    <div class="ed-right">
+      <p class="eyebrow">— The Veloce Promise</p>
+      <h2 class="section-heading">We Believe Every<br/>Driver Deserves<br/><em>Perfection.</em></h2>
+      <p class="ed-body">
+        In 2012, we started with a single promise: to make the experience of buying a luxury car in Egypt as exceptional as the cars themselves. No games. No pressure. Just genuine passion for extraordinary automobiles and the people who love them.
+      </p>
+      <div class="ed-stats">
+        <div class="estat">
+          <i class="fa-solid fa-magnifying-glass-chart"></i>
+          <div>
+            <strong>Full Vehicle Report</strong>
+            <span>Every car comes with a complete history and inspection report</span>
+          </div>
+        </div>
+        <div class="estat">
+          <i class="fa-solid fa-file-contract"></i>
+          <div>
+            <strong>White-Glove Paperwork</strong>
+            <span>We handle every document, every stamp, every signature</span>
+          </div>
+        </div>
+        <div class="estat">
+          <i class="fa-solid fa-truck-fast"></i>
+          <div>
+            <strong>Delivered to Your Door</strong>
+            <span>Your new car arrives at your home, detailed and ready</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWROOM -->
+  <section class="showroom" id="showroom">
+    <div class="sr-top">
+      <p class="eyebrow">— Our Showroom</p>
+      <h2 class="section-heading">An Experience<br/><em>Worth Visiting</em></h2>
+    </div>
+    <div class="sr-grid">
+      <div class="sr-card big">
+        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80" alt="" />
+        <div class="sr-card-overlay">
+          <span>Main Floor</span>
+          <h3>The Gallery</h3>
+        </div>
+      </div>
+      <div class="sr-card">
+        <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&q=80" alt=""/>
+        <div class="sr-card-overlay">
+          <span>Floor 2</span>
+          <h3>Classic Wing</h3>
+        </div>
+      </div>
+      <div class="sr-card">
+        <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=600&q=80" alt=""/>
+        <div class="sr-card-overlay">
+          <span>Ground Floor</span>
+          <h3>Sports Hall</h3>
+        </div>
+      </div>
+    </div>
+    <div class="sr-info">
+      <div class="sri">
+        <i class="fa-solid fa-location-dot"></i>
+        <div><strong>Location</strong><span>15 El-Mokhayam El-Daem, New Cairo</span></div>
+      </div>
+      <div class="sri">
+        <i class="fa-solid fa-clock"></i>
+        <div><strong>Hours</strong><span>Saturday – Thursday: 10:00 AM – 9:00 PM</span></div>
+      </div>
+      <div class="sri">
+        <i class="fa-solid fa-phone"></i>
+        <div><strong>Appointments</strong><span>+20 100 123 4567</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERITAGE -->
+  <section class="heritage" id="heritage">
+    <div class="heritage-inner">
+      <div class="heritage-text">
+        <p class="eyebrow">— Our Heritage</p>
+        <h2 class="section-heading">12 Years.<br/>Thousands of<br/><em>Happy Drivers.</em></h2>
+        <p class="heritage-body">From our first sale in 2012 to becoming Egypt's most trusted luxury car destination — every year has been defined by an obsessive commitment to quality, honesty, and the pure joy of driving.</p>
+        <a href="#contact" class="cta-gold" style="margin-top:2.5rem;">
+          <span>Start Your Journey</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="heritage-timeline">
+        <div class="tl-item">
+          <div class="tl-year">2012</div>
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <strong>Founded</strong>
+            <p>Veloce opens its first showroom in New Cairo with 12 vehicles.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2015</div>
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <strong>Expanded</strong>
+            <p>Second floor added. First Rolls-Royce and Bentley inventory.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2019</div>
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <strong>Award Winning</strong>
+            <p>Named Egypt's Best Luxury Dealer by AutoArabia Magazine.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2024</div>
+          <div class="tl-dot active"></div>
+          <div class="tl-content">
+            <strong>Today</strong>
+            <p>Over 320 cars, 1,800+ clients served, and still growing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="t-header">
+      <p class="eyebrow">— Client Voices</p>
+      <h2 class="section-heading">Words from<br/><em>Our Clients</em></h2>
+    </div>
+    <div class="t-grid">
+      <div class="tq">
+        <i class="fa-solid fa-quote-left tq-icon"></i>
+        <p>"I've bought cars from dealers all over the world. Veloce is the only place in Egypt where the experience matched the car itself. Absolute class."</p>
+        <div class="tq-author">
+          <div class="tq-av">KA</div>
+          <div><strong>Karim Abdel Aziz</strong><span>Purchased: Porsche 911</span></div>
+        </div>
+      </div>
+      <div class="tq tq-gold">
+        <i class="fa-solid fa-quote-left tq-icon"></i>
+        <p>"They found my dream Ferrari within 3 weeks. Handled every single detail from import to registration. I didn't lift a finger. Pure luxury service."</p>
+        <div class="tq-author">
+          <div class="tq-av">LM</div>
+          <div><strong>Layla Mostafa</strong><span>Purchased: Ferrari Roma</span></div>
+        </div>
+      </div>
+      <div class="tq">
+        <i class="fa-solid fa-quote-left tq-icon"></i>
+        <p>"What sets Veloce apart is the honesty. No games, no pressure. They told me everything about the car — good and bad — and I respected that enormously."</p>
+        <div class="tq-author">
+          <div class="tq-av">HE</div>
+          <div><strong>Hany El-Sayed</strong><span>Purchased: Bentley Bentayga</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-bg">
+      <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=1600&q=80" alt="" />
+      <div class="contact-bg-overlay"></div>
+    </div>
+    <div class="contact-inner">
+      <div class="contact-left">
+        <p class="eyebrow" style="color:#C9A84C;">— Private Enquiry</p>
+        <h2 class="section-heading" style="color:#fff;">Speak with a<br/><em>Specialist.</em></h2>
+        <p style="color:rgba(255,255,255,0.6);line-height:1.8;margin-top:1rem;max-width:340px;">
+          Our consultants are available six days a week to answer any question and help you find the perfect vehicle.
+        </p>
+        <div class="contact-details">
+          <a href="tel:+201001234567" class="cd">
+            <i class="fa-solid fa-phone-volume"></i>
+            <span>+20 100 123 4567</span>
+          </a>
+          <a href="mailto:private@veloce.eg" class="cd">
+            <i class="fa-solid fa-envelope"></i>
+            <span>private@veloce.eg</span>
+          </a>
+          <div class="cd">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>15 El-Mokhayam El-Daem, New Cairo</span>
+          </div>
+        </div>
+        <div class="contact-social">
+          <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="contact-right">
+        <form class="enquiry-form" id="contact-form">
+          <div class="ef-row">
+            <div class="ef-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Your name" required/>
+            </div>
+            <div class="ef-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+20 1XX XXX XXXX" required/>
+            </div>
+          </div>
+          <div class="ef-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com"/>
+          </div>
+          <div class="ef-group">
+            <label>I'm interested in</label>
+            <select>
+              <option>Purchasing a vehicle</option>
+              <option>Selling my vehicle</option>
+              <option>Private financing</option>
+              <option>General enquiry</option>
+            </select>
+          </div>
+          <div class="ef-group">
+            <label>Your Message</label>
+            <textarea rows="4" placeholder="Tell us about the car you have in mind — brand, model, budget..."></textarea>
+          </div>
+          <button type="submit" class="ef-submit">
+            <span>Send Enquiry</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+          <div class="ef-success" id="ef-success">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Thank you. A specialist will contact you within 2 hours.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="ft-brand">
+        <div class="footer-logo">VELOCE</div>
+        <p>Cairo's most distinguished luxury car showroom. Est. 2012.</p>
+        <div class="ft-social">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="ft-col">
+        <h4>Showroom</h4>
+        <a href="#collection">Our Collection</a>
+        <a href="#showroom">The Gallery</a>
+        <a href="#heritage">Our Story</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="ft-col">
+        <h4>Brands</h4>
+        <a href="#">Ferrari</a>
+        <a href="#">Lamborghini</a>
+        <a href="#">Rolls-Royce</a>
+        <a href="#">Porsche</a>
+        <a href="#">Bentley</a>
+      </div>
+      <div class="ft-col">
+        <h4>Services</h4>
+        <a href="#">Private Purchase</a>
+        <a href="#">Vehicle Import</a>
+        <a href="#">Luxury Financing</a>
+        <a href="#">Consignment Sales</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 VELOCE. All rights reserved.</span>
+      <span>Designed with precision in Cairo, Egypt.</span>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-box" id="modal-box">
+      <button class="modal-close-btn" id="modal-close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button class="btt" id="btt" title="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
